@@ -1,0 +1,7 @@
+cc_library(
+    name = "fastpath",
+    srcs = ["fastpath.c"],
+    hdrs = ["fastpath.h"],
+    includes = ["."],  # eksportuje katalog c/ na -I dla zależnych
+    visibility = ["//visibility:public"],
+)

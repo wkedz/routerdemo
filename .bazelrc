@@ -1,0 +1,6 @@
+build --enable_bzlmod
+common --experimental_convenience_symlinks=normal
+
+# Test output & coverage
+test --test_output=errors
+coverage --combined_report=lcov

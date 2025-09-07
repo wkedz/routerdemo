@@ -1,0 +1,12 @@
+.bazelrc
+MODULE.bazel
+README.md
+c/BUILD.bazel
+c/fastpath.c
+c/fastpath.h
+cmd/router/BUILD.bazel
+cmd/router/main.go
+router/BUILD.bazel
+router/fastpath.go
+router/router.go
+router/router_test.go
